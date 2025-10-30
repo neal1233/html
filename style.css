@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:rgb(255, 254, 252)
+}
+
+header{
+    background-color:rgb(196, 226, 226)
+}
+h2{
+    color:black
+}
+
+table{
+    border:10px soild green;
+}
+
+
+header img{
+    float:right;
+}
+
+header img{
+    float:right
+}
+
+title{
+    background-color:yellow
+}
+
+main p {
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: rgb(196, 226, 226);
+}
+
+nav li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link and background color on hover */
+nav li a:hover {
+  background-color: #fafafa;
+  color: rgb(253, 246, 246);
+}
+
+
+
+
+
+
+
+
+
